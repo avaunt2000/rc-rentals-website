@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- RC Rentals & Tours - Matara Main Location Page (v0.3.0) -->
+<!-- RC Rentals & Tours - Matara Main Location Page (v0.4.0) -->
 <html lang="en">
 <head>
   <!-- Support all letters and symbols cleanly -->
@@ -9,17 +9,17 @@
   <!-- Page title shown on browser tab and Google search -->
   <title>RC Rentals & Tours · Matara (Main Location)</title>
   <!-- Short honest summary for Google search results -->
-  <meta name="description" content="Self-drive cars in Matara with South Coast hotel and villa delivery to Mirissa, Weligama, Ahangama, Hiriketiya, and Dikwella.">
-  <!-- Reuse our exact same shared design file with zero extra CSS -->
+  <meta name="description" content="Self-drive cars in Matara with hotel and villa delivery to Mirissa, Weligama, and Ahangama.">
+  <!-- Load our shared design file from one folder up -->
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
 
-  <!-- Top bar with main location name and link to all branches -->
+  <!-- Top bar with Matara main location name and shared Facebook link -->
   <header class="site-header">
     <div class="container header-inner">
       <span class="brand">RC Rentals &amp; Tours · Matara</span>
-      <a class="branch-link" href="../">All Branches</a>
+      <a class="branch-link" href="https://www.facebook.com/rcrentals.lk" target="_blank" rel="noopener">Facebook</a>
     </div>
   </header>
 
@@ -28,41 +28,76 @@
 
     <!-- First part: simple greeting, 24-hour schedule, and Matara contact buttons -->
     <section class="welcome">
-      <!-- Main heading for visitors and Google -->
-      <h1>Hello, we rent self-drive cars in Matara and along the South Coast.</h1>
-      <!-- Simple note on main location pickup or South Coast delivery -->
+      <!-- Main heading for Matara and nearby western towns -->
+      <h1>Hello, we rent self-drive cars in Matara and nearby South Coast towns.</h1>
+      <!-- Simple note on main location pickup or hotel delivery -->
       <p>Collect at our Matara main location or ask for delivery to your hotel or villa.</p>
       <!-- Opening hours from the Matara Google Profile -->
       <p class="hours">Open daily · 24 hours</p>
 
       <!-- Direct WhatsApp and phone call buttons for Matara (+94 76 220 3311) -->
       <div class="actions">
-        <!-- Opens WhatsApp to the Matara number with a starter message -->
-        <a class="btn btn-primary" href="https://wa.me/94762203311?text=Hi!%20I'd%20like%20to%20check%20car%20availability%20in%20Matara." target="_blank" rel="noopener">WhatsApp Anytime</a>
+        <!-- Opens WhatsApp asking for pickup location and dates upfront -->
+        <a class="btn btn-primary" href="https://wa.me/94762203311?text=Hi!%20I'd%20like%20to%20rent%20a%20car%20in%20Matara.%20Pickup%20location%20%26%20dates%3A%20" target="_blank" rel="noopener">WhatsApp Anytime</a>
         <!-- Dials the Matara main location number with +94 country code -->
         <a class="btn btn-secondary" href="tel:+94762203311">Call +94 76 220 3311</a>
       </div>
-      <!-- Quiet jump link to view cars on the main home page -->
-      <p class="cars-jump"><a class="car-link" href="../#cars">View our cars &rarr;</a></p>
     </section>
 
-    <!-- Second part: short, clear rental rules, documents, and delivery towns -->
+    <!-- Second part: real photos and simple facts for our cars -->
+    <section class="cars">
+      <!-- Section title -->
+      <h2>Our Cars</h2>
+
+      <!-- Two-column layout on laptops, stacked on phones -->
+      <div class="car-grid">
+
+        <!-- Card 1: Compact hybrid with free local South Coast delivery -->
+        <article class="car-card">
+          <!-- Wagon R photo loaded from the shared assets folder -->
+          <img class="car-photo photo-wagon" src="../assets/vehicles/wagon-r-product.jpg" alt="Suzuki Wagon R Hybrid">
+          <!-- Text details inside the card -->
+          <div class="car-body">
+            <h3>Suzuki Wagon R Hybrid</h3>
+            <p class="car-specs">Automatic · A/C · Free local hotel delivery</p>
+            <!-- Quiet WhatsApp link asking pickup location and dates for Wagon R -->
+            <a class="car-link" href="https://wa.me/94762203311?text=Hi!%20Is%20a%20Suzuki%20Wagon%20R%20available%3F%20Pickup%20location%20%26%20dates%3A%20" target="_blank" rel="noopener">Ask on WhatsApp &rarr;</a>
+          </div>
+        </article>
+
+        <!-- Card 2: Comfortable sedan hybrid -->
+        <article class="car-card">
+          <!-- Prius photo loaded from the shared assets folder -->
+          <img class="car-photo photo-prius" src="../assets/vehicles/prius-product.jpg" alt="Toyota Prius Hybrid">
+          <!-- Text details inside the card -->
+          <div class="car-body">
+            <h3>Toyota Prius Hybrid</h3>
+            <p class="car-specs">Automatic · A/C · Spacious sedan</p>
+            <!-- Quiet WhatsApp link asking pickup location and dates for Prius -->
+            <a class="car-link" href="https://wa.me/94762203311?text=Hi!%20Is%20a%20Toyota%20Prius%20available%3F%20Pickup%20location%20%26%20dates%3A%20" target="_blank" rel="noopener">Ask on WhatsApp &rarr;</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Third part: short, clear rental rules, documents, and non-overlapping delivery towns -->
     <section class="info">
       <!-- Friendly section title -->
       <h2>Good to Know</h2>
 
       <!-- Easy-to-scan bullet list inside a calm box -->
       <ul class="info-list">
-        <!-- Rental lengths -->
-        <li><strong>Rentals:</strong> Daily, weekly, or monthly.</li>
+        <!-- Rental lengths and honest rate note -->
+        <li><strong>Rentals:</strong> Daily, weekly, or monthly (rates depend on pickup town and rental length).</li>
         <!-- Driving license and ID rules -->
         <li><strong>Documents:</strong> Valid driving license (Sri Lankan driving permit for foreign visitors) and Passport or NIC.</li>
-        <!-- Exact South Coast delivery details from the Matara profile -->
-        <li><strong>Pickup &amp; Delivery:</strong> Collect at our Matara main location, or free hotel and villa delivery (Wagon R) in Mirissa, Weligama, Ahangama, Hiriketiya, and Dikwella.</li>
+        <!-- Non-overlapping delivery towns handled by Matara -->
+        <li><strong>Pickup &amp; Delivery:</strong> Collect at our Matara main location, or free hotel and villa delivery (Wagon R) in Mirissa, Weligama, and Ahangama.</li>
       </ul>
     </section>
 
-    <!-- Third part: exact Matara main location address and Google Maps link -->
+    <!-- Fourth part: exact Matara main location address and Google Maps link -->
     <section class="location">
       <!-- Section title -->
       <h2>Find Us</h2>
@@ -78,11 +113,11 @@
 
   </main>
 
-  <!-- Quiet bottom footer with Hiriketiya branch link, Facebook, and business status -->
+  <!-- Quiet bottom footer with plain unlinked branch text to avoid number mix-ups -->
   <footer class="site-footer">
     <div class="container">
-      <!-- Connects main location to the Hiriketiya service branch -->
-      <p>Main Location · Service branch in <a href="../hiriketiya/">Hiriketiya &amp; Dikwella</a></p>
+      <!-- Plain text note (no cross-branch link) -->
+      <p>Family-run service · RC Rentals &amp; Tours · Matara Main Location</p>
       <!-- Shared Facebook link and registration line (add exact Reg. No. here later) -->
       <p><a href="https://www.facebook.com/rcrentals.lk" target="_blank" rel="noopener">Facebook</a> · Registered business in Sri Lanka</p>
     </div>

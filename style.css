@@ -1,4 +1,4 @@
-/* RC Rentals & Tours - Shared Stylesheet (v0.3.0) */
+/* RC Rentals & Tours - Shared Stylesheet (v0.4.0) */
 
 /* Easy-on-the-eyes color palette stored as reusable names */
 :root {
@@ -9,11 +9,6 @@
   --border-soft: #e4e2da;
   --green-calm: #2a5c43;
   --green-hover: #214935;
-}
-
-/* Smooth scrolling when jumping to #cars on the home page */
-html {
-  scroll-behavior: smooth;
 }
 
 /* Keep padding inside element widths so nothing overflows the screen */
@@ -47,7 +42,7 @@ body {
   padding: 16px 0;
 }
 
-/* Put brand name on the left and branch link on the right */
+/* Put brand name on the left and link on the right */
 .header-inner {
   display: flex;
   justify-content: space-between;
@@ -62,7 +57,7 @@ body {
   color: var(--text-main);
 }
 
-/* Quiet link back to the main all-branches page */
+/* Quiet link in the top right corner */
 .branch-link {
   font-size: 14px;
   color: var(--text-muted);
@@ -89,24 +84,18 @@ body {
   margin-bottom: 24px;
 }
 
-/* Quiet opening hours line right above the buttons */
+/* Quiet line right above the buttons */
 .welcome .hours {
   font-size: 15px;
   color: var(--text-muted);
   margin-bottom: 14px;
 }
 
-/* Place WhatsApp and Call buttons neatly side by side */
+/* Place action buttons neatly side by side */
 .actions {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-}
-
-/* Quiet link below branch buttons to view cars on the home page */
-.welcome .cars-jump {
-  margin-top: 18px;
-  margin-bottom: 0;
 }
 
 /* Shared button shape and tap-friendly size */
@@ -121,7 +110,7 @@ body {
   transition: background-color 0.15s ease;
 }
 
-/* Calm forest green button for WhatsApp */
+/* Calm forest green primary button */
 .btn-primary {
   background-color: var(--green-calm);
   color: #fcfbf8;
@@ -214,11 +203,6 @@ body {
   margin-bottom: 14px;
 }
 
-/* Remove extra bottom gap when a card has no link underneath */
-.car-specs:last-child {
-  margin-bottom: 0;
-}
-
 /* Quiet green text link at the bottom of each card */
 .car-link {
   margin-top: auto;
@@ -234,7 +218,7 @@ body {
   text-underline-offset: 3px;
 }
 
-/* Good to Know section separated by a soft top line */
+/* Good to Know / How It Works section separated by a soft top line */
 .info {
   border-top: 1px solid var(--border-soft);
   padding: 36px 0 48px;
@@ -247,7 +231,7 @@ body {
   margin-bottom: 20px;
 }
 
-/* Soft card box holding the three bullet lines */
+/* Soft card box holding bullet or numbered lines */
 .info-list {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-soft);
@@ -258,7 +242,7 @@ body {
   gap: 12px;
 }
 
-/* Readable spacing for each bullet line */
+/* Readable spacing for each list line */
 .info-list li {
   font-size: 16px;
   color: var(--text-main);

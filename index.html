@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- RC Rentals & Tours - Main Home Page (v0.3.0) -->
+<!-- RC Rentals & Tours - Main Home Page (v0.4.0) -->
 <html lang="en">
 <head>
   <!-- Support all letters and symbols cleanly -->
@@ -7,10 +7,10 @@
   <!-- Fit phone, tablet, and laptop screens properly -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Main brand title shown on browser tab and Google search -->
-  <title>RC Rentals & Tours · Matara & Hiriketiya</title>
+  <title>RC Rentals & Tours · South Coast Car Rentals</title>
   <!-- Short honest summary for Google search and Facebook shares -->
-  <meta name="description" content="Family-run self-drive car rental service on Sri Lanka's South Coast, with locations in Matara and Hiriketiya.">
-  <!-- Load our shared design file from this same main folder -->
+  <meta name="description" content="Family-run self-drive car rental service on Sri Lanka's South Coast, serving Matara, Mirissa, Weligama, Hiriketiya, and Dikwella.">
+  <!-- Load our shared design file -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -26,56 +26,23 @@
   <!-- Main page content -->
   <main class="container">
 
-    <!-- First part: simple family-run greeting and humble location buttons -->
+    <!-- First part: family-run greeting and clear, non-overlapping area buttons -->
     <section class="welcome">
       <!-- Main heading introducing the whole business -->
       <h1>Hello, we are a family-run self-drive car rental service on Sri Lanka's South Coast.</h1>
-      <!-- Quiet prompt right above the two location buttons -->
-      <p class="hours">Choose the location closest to you:</p>
+      <!-- Quiet prompt right above the two area buttons -->
+      <p class="hours">Choose the area closest to you:</p>
 
-      <!-- Two simple, equal buttons to enter the right location -->
+      <!-- Two clear area buttons so visitors go straight to the right branch -->
       <div class="actions">
-        <!-- Goes to the Matara main location page -->
-        <a class="btn btn-primary" href="matara/">Matara · Main Location</a>
-        <!-- Goes to the Hiriketiya service location page -->
+        <!-- Routes Matara, Mirissa, Weligama, and Ahangama visitors to Matara -->
+        <a class="btn btn-primary" href="matara/">Matara · Mirissa · Weligama</a>
+        <!-- Routes Hiriketiya and Dikwella visitors to Hiriketiya -->
         <a class="btn btn-primary" href="hiriketiya/">Hiriketiya &amp; Dikwella</a>
       </div>
     </section>
 
-    <!-- Second part: shared car showcase (id="cars" lets branch pages jump right here) -->
-    <section id="cars" class="cars">
-      <!-- Section title -->
-      <h2>Our Cars</h2>
-
-      <!-- Two-column layout on laptops, stacked on phones -->
-      <div class="car-grid">
-
-        <!-- Card 1: Suzuki Wagon R Hybrid -->
-        <article class="car-card">
-          <!-- Wagon R photo loaded from the assets folder -->
-          <img class="car-photo photo-wagon" src="assets/vehicles/wagon-r-product.jpg" alt="Suzuki Wagon R Hybrid with surfboard roof rack">
-          <!-- Car name and key facts (no WhatsApp link here so visitors pick their branch first) -->
-          <div class="car-body">
-            <h3>Suzuki Wagon R Hybrid</h3>
-            <p class="car-specs">Automatic · A/C · Surfboard rack option</p>
-          </div>
-        </article>
-
-        <!-- Card 2: Toyota Prius Hybrid -->
-        <article class="car-card">
-          <!-- Prius photo loaded from the assets folder -->
-          <img class="car-photo photo-prius" src="assets/vehicles/prius-product.jpg" alt="Toyota Prius Hybrid">
-          <!-- Car name and key facts -->
-          <div class="car-body">
-            <h3>Toyota Prius Hybrid</h3>
-            <p class="car-specs">Automatic · A/C · Arranged on request</p>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- Third part: 3 calm numbered steps for first-time renters -->
+    <!-- Second part: 3 calm numbered steps with clear rate transparency -->
     <section class="info">
       <!-- Section title -->
       <h2>How It Works</h2>
@@ -83,21 +50,21 @@
       <!-- Numbered list (<ol>) showing the 3 simple steps -->
       <ol class="info-list">
         <!-- Step 1 -->
-        <li>Pick your closest location above and message us on WhatsApp.</li>
+        <li>Pick your closest area above to see our cars and message us on WhatsApp.</li>
         <!-- Step 2 -->
         <li>Share a valid driving license (Sri Lankan driving permit for foreign visitors) and Passport or NIC.</li>
         <!-- Step 3 -->
-        <li>Collect at our location or ask for hotel and villa delivery.</li>
+        <li>Collect at our location or ask for hotel and villa delivery (rates depend on pickup town and rental length).</li>
       </ol>
     </section>
 
   </main>
 
-  <!-- Quiet bottom footer linking both locations and Facebook -->
+  <!-- Quiet bottom footer -->
   <footer class="site-footer">
     <div class="container">
-      <!-- Quick text links to both branch pages -->
-      <p>RC Rentals &amp; Tours · <a href="matara/">Matara</a> &amp; <a href="hiriketiya/">Hiriketiya</a></p>
+      <!-- Plain branch summary -->
+      <p>RC Rentals &amp; Tours · Matara (Main Location) &amp; Hiriketiya</p>
       <!-- Shared Facebook link and registration line (add exact Reg. No. here later) -->
       <p><a href="https://www.facebook.com/rcrentals.lk" target="_blank" rel="noopener">Facebook</a> · Registered business in Sri Lanka</p>
     </div>
