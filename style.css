@@ -1,4 +1,4 @@
-/* RC Rentals & Tours - Shared Stylesheet (v0.0.2) */
+/* RC Rentals & Tours - Shared Stylesheet (v0.0.3) */
 
 /* Easy-on-the-eyes color palette stored as reusable names */
 :root {
@@ -216,6 +216,36 @@ body {
 .car-link:hover {
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+/* Good to Know section separated by a soft top line */
+.info {
+  border-top: 1px solid var(--border-soft);
+  padding: 36px 0 48px;
+}
+
+/* Section title matching Our Cars */
+.info h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Soft card box holding the three bullet lines */
+.info-list {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  padding: 20px 24px 20px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Readable spacing for each bullet line */
+.info-list li {
+  font-size: 16px;
+  color: var(--text-main);
 }
 
 /* Stack cards into one column and make buttons full-width on phones */
