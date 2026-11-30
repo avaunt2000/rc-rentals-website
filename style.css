@@ -1,0 +1,145 @@
+/* RC Rentals & Tours - Shared Stylesheet (v0.0.1) */
+
+/* Easy-on-the-eyes color palette stored as reusable names */
+:root {
+  --bg-page: #f6f5f0;
+  --bg-surface: #fcfbf8;
+  --text-main: #2b2e2c;
+  --text-muted: #59605c;
+  --border-soft: #e4e2da;
+  --green-calm: #2a5c43;
+  --green-hover: #214935;
+}
+
+/* Keep padding inside element widths so nothing overflows the screen */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Soft warm paper background and clean built-in device font */
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Keep content centered and comfortable to read on wide screens */
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Simple top bar with a quiet bottom border */
+.site-header {
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-soft);
+  padding: 16px 0;
+}
+
+/* Put brand name on the left and branch link on the right */
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Business name styling */
+.brand {
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--text-main);
+}
+
+/* Quiet link back to the main all-branches page */
+.branch-link {
+  font-size: 14px;
+  color: var(--text-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Generous breathing room around the welcome section */
+.welcome {
+  padding: 48px 0 40px;
+}
+
+/* Calm main heading that looks natural, not loud */
+.welcome h1 {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 14px;
+}
+
+/* Supporting sentence below the main heading */
+.welcome p {
+  color: var(--text-main);
+  margin-bottom: 24px;
+}
+
+/* Quiet opening hours line right above the buttons */
+.welcome .hours {
+  font-size: 15px;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+/* Place WhatsApp and Call buttons neatly side by side */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Shared button shape and tap-friendly size */
+.btn {
+  display: inline-block;
+  padding: 13px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  text-align: center;
+  transition: background-color 0.15s ease;
+}
+
+/* Calm forest green button for WhatsApp */
+.btn-primary {
+  background-color: var(--green-calm);
+  color: #fcfbf8;
+}
+
+/* Slightly darker green when hovered or tapped */
+.btn-primary:hover {
+  background-color: var(--green-hover);
+}
+
+/* Soft outlined button for phone calls */
+.btn-secondary {
+  background-color: var(--bg-surface);
+  color: var(--text-main);
+  border: 1px solid var(--border-soft);
+}
+
+/* Subtle shade change on hover for call button */
+.btn-secondary:hover {
+  background-color: #eceae2;
+}
+
+/* Make buttons full-width and easy to tap on narrow phones */
+@media (max-width: 480px) {
+  .welcome {
+    padding: 36px 0 32px;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
