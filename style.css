@@ -1,4 +1,4 @@
-/* RC Rentals & Tours - Shared Stylesheet (v0.0.3) */
+/* RC Rentals & Tours - Shared Stylesheet (v0.1.0) */
 
 /* Easy-on-the-eyes color palette stored as reusable names */
 :root {
@@ -248,8 +248,70 @@ body {
   color: var(--text-main);
 }
 
-/* Stack cards into one column and make buttons full-width on phones */
+/* Find Us section separated by a soft top line */
+.location {
+  border-top: 1px solid var(--border-soft);
+  padding: 36px 0 48px;
+}
+
+/* Section title matching previous sections */
+.location h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Soft rounded box holding the street address and map link */
+.location-box {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  padding: 20px 24px;
+}
+
+/* Street address text */
+.address {
+  font-size: 16px;
+  color: var(--text-main);
+  margin-bottom: 10px;
+}
+
+/* Quiet bottom footer with soft top border */
+.site-footer {
+  border-top: 1px solid var(--border-soft);
+  padding: 28px 0 44px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* Small gap between the two footer lines */
+.site-footer p + p {
+  margin-top: 6px;
+}
+
+/* Quiet underlined links in the footer */
+.site-footer a {
+  color: var(--text-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Darken footer link slightly on hover */
+.site-footer a:hover {
+  color: var(--text-main);
+}
+
+/* Hide the mobile bottom bar on laptop and desktop screens */
+.mobile-bar {
+  display: none;
+}
+
+/* Adjust layout and enable bottom thumb bar on small phone screens */
 @media (max-width: 560px) {
+  body {
+    padding-bottom: 74px;
+  }
+
   .welcome {
     padding: 36px 0 32px;
   }
@@ -260,5 +322,25 @@ body {
 
   .car-grid {
     grid-template-columns: 1fr;
+  }
+
+  .mobile-bar {
+    display: flex;
+    gap: 10px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: var(--bg-surface);
+    border-top: 1px solid var(--border-soft);
+    padding: 10px 16px;
+    z-index: 10;
+  }
+
+  .mobile-bar .btn {
+    width: auto;
+    flex: 1;
+    padding: 11px 12px;
+    font-size: 15px;
   }
 }
