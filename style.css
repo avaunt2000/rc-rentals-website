@@ -1,4 +1,4 @@
-/* RC Rentals & Tours - Shared Stylesheet (v0.0.1) */
+/* RC Rentals & Tours - Shared Stylesheet (v0.0.2) */
 
 /* Easy-on-the-eyes color palette stored as reusable names */
 :root {
@@ -133,13 +133,102 @@ body {
   background-color: #eceae2;
 }
 
-/* Make buttons full-width and easy to tap on narrow phones */
-@media (max-width: 480px) {
+/* Our Cars section with a soft top line to separate sections */
+.cars {
+  border-top: 1px solid var(--border-soft);
+  padding: 36px 0 48px;
+}
+
+/* Calm section title above the car cards */
+.cars h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Show two car cards side by side on wider screens */
+.car-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* Soft paper card box with gentle rounded corners */
+.car-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Frame tall and wide photos to the exact same rectangle */
+.car-photo {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  display: block;
+}
+
+/* Center Wagon R photo so roof rack and wheels stay visible */
+.photo-wagon {
+  object-position: 50% 48%;
+}
+
+/* Focus Prius photo slightly left where the car sits */
+.photo-prius {
+  object-position: 36% 55%;
+}
+
+/* Comfortable spacing around text inside each card */
+.car-body {
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+/* Car model name */
+.car-body h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+/* Short one-line car features */
+.car-specs {
+  font-size: 15px;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+/* Quiet green text link at the bottom of each card */
+.car-link {
+  margin-top: auto;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--green-calm);
+  text-decoration: none;
+}
+
+/* Underline card link gently when hovered */
+.car-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Stack cards into one column and make buttons full-width on phones */
+@media (max-width: 560px) {
   .welcome {
     padding: 36px 0 32px;
   }
 
   .btn {
     width: 100%;
+  }
+
+  .car-grid {
+    grid-template-columns: 1fr;
   }
 }
