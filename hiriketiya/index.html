@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- RC Rentals & Tours - Hiriketiya Page (v0.4.1) -->
+<!-- RC Rentals & Tours - Hiriketiya Page (v0.5.0) -->
 <html lang="en">
 <head>
   <!-- Support all letters and symbols cleanly -->
@@ -35,48 +35,74 @@
       <!-- Opening hours placed right above contact buttons -->
       <p class="hours">Open daily 9:00 AM – 9:00 PM</p>
 
-      <!-- Direct WhatsApp and phone call buttons -->
+      <!-- Direct WhatsApp and phone call buttons (keeps original simple pre-typed message) -->
       <div class="actions">
-        <!-- Opens WhatsApp with a simple polite greeting -->
+        <!-- Opens WhatsApp with our simple polite greeting -->
         <a class="btn btn-primary" href="https://wa.me/94781803010?text=Hi!%20I'd%20like%20to%20check%20car%20availability%20in%20Hiriketiya." target="_blank" rel="noopener">WhatsApp Anytime</a>
         <!-- Dials the Hiriketiya number with +94 country code -->
         <a class="btn btn-secondary" href="tel:+94781803010">Call +94 78 180 3010</a>
       </div>
     </section>
 
-    <!-- Second part: real photos and simple facts for our cars -->
-    <section class="cars">
+    <!-- Second part: interactive WhatsApp message builder for Hiriketiya -->
+    <section class="draft" data-branch="Hiriketiya">
       <!-- Section title -->
-      <h2>Our Cars</h2>
+      <h2>Draft Your Rental Message</h2>
 
-      <!-- Two-column layout on laptops, stacked on phones -->
-      <div class="car-grid">
+      <!-- Soft card box holding dropdowns, dates, live preview, and copy button -->
+      <div class="draft-box">
 
-        <!-- Card 1: Main self-drive car -->
-        <article class="car-card">
-          <!-- Wagon R photo loaded from the shared assets folder -->
-          <img class="car-photo photo-wagon" src="../assets/vehicles/wagon-r-product.jpg" alt="Suzuki Wagon R Hybrid with surfboard roof rack">
-          <!-- Text details inside the card -->
-          <div class="car-body">
-            <h3>Suzuki Wagon R Hybrid</h3>
-            <p class="car-specs">Automatic · A/C · Surfboard rack available</p>
-            <!-- Quiet WhatsApp link pre-filled for Wagon R -->
-            <a class="car-link" href="https://wa.me/94781803010?text=Hi!%20Is%20a%20Suzuki%20Wagon%20R%20available%20in%20Hiriketiya%3F" target="_blank" rel="noopener">Ask on WhatsApp &rarr;</a>
+        <!-- Row 1: Rental Type and dynamic Vehicle dropdown -->
+        <div class="draft-row">
+          <!-- Choose Self-Drive, With Driver, or Airport Ride -->
+          <div class="field">
+            <label for="rental-type">Rental Type</label>
+            <select id="rental-type">
+              <option value="Self-Drive">Self-Drive</option>
+              <option value="With Driver">With Driver</option>
+              <option value="Airport Ride">Airport Ride</option>
+            </select>
           </div>
-        </article>
 
-        <!-- Card 2: Larger car arranged when requested -->
-        <article class="car-card">
-          <!-- Prius photo loaded from the shared assets folder -->
-          <img class="car-photo photo-prius" src="../assets/vehicles/prius-product.jpg" alt="Toyota Prius Hybrid in Hiriketiya">
-          <!-- Text details inside the card -->
-          <div class="car-body">
-            <h3>Toyota Prius Hybrid</h3>
-            <p class="car-specs">Automatic · A/C · Arranged on request</p>
-            <!-- Quiet WhatsApp link pre-filled for Prius -->
-            <a class="car-link" href="https://wa.me/94781803010?text=Hi!%20Is%20a%20Toyota%20Prius%20available%20in%20Hiriketiya%3F" target="_blank" rel="noopener">Ask on WhatsApp &rarr;</a>
+          <!-- Vehicle list updates automatically based on Rental Type -->
+          <div class="field">
+            <label for="vehicle">Vehicle</label>
+            <select id="vehicle"></select>
           </div>
-        </article>
+        </div>
+
+        <!-- Row 2: Pickup and Return date + time range -->
+        <div class="draft-row">
+          <!-- Start / Pickup date and time -->
+          <div class="field">
+            <label for="start-date">From (Date &amp; Time)</label>
+            <div class="date-time-pair">
+              <input type="date" id="start-date">
+              <select id="start-time" aria-label="Pickup time"></select>
+            </div>
+          </div>
+
+          <!-- End / Return date and time -->
+          <div class="field">
+            <label for="end-date" id="end-label">To (Date &amp; Time)</label>
+            <div class="date-time-pair">
+              <input type="date" id="end-date">
+              <select id="end-time" aria-label="Return time"></select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live message preview box that updates as options change -->
+        <div class="preview-wrap">
+          <span class="preview-label">Message Preview</span>
+          <pre id="message-preview" class="preview-box"></pre>
+        </div>
+
+        <!-- Copy button and quiet helper note -->
+        <div class="copy-row">
+          <button type="button" id="copy-btn" class="btn btn-primary">Copy Message</button>
+          <span id="copy-hint" class="copy-hint">Copy and paste into WhatsApp above.</span>
+        </div>
 
       </div>
     </section>
@@ -113,15 +139,17 @@
 
   </main>
 
-  <!-- Quiet bottom footer with plain unlinked branch text to avoid number mix-ups -->
+  <!-- Quiet bottom footer with plain unlinked branch text -->
   <footer class="site-footer">
     <div class="container">
-      <!-- Plain text note (no cross-branch link) -->
+      <!-- Plain text note -->
       <p>Family-run service · Hiriketiya branch of RC Rentals &amp; Tours (Matara)</p>
       <!-- Shared Facebook link and registration line (add exact Reg. No. here later) -->
       <p><a href="https://www.facebook.com/rcrentals.lk" target="_blank" rel="noopener">Facebook</a> · Registered business in Sri Lanka</p>
     </div>
   </footer>
 
+  <!-- Load our shared message builder script -->
+  <script src="../script.js"></script>
 </body>
 </html>

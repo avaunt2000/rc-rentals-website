@@ -1,4 +1,4 @@
-/* RC Rentals & Tours - Shared Stylesheet (v0.4.0) */
+/* RC Rentals & Tours - Shared Stylesheet (v0.5.0) */
 
 /* Easy-on-the-eyes color palette stored as reusable names */
 :root {
@@ -7,6 +7,7 @@
   --text-main: #2b2e2c;
   --text-muted: #59605c;
   --border-soft: #e4e2da;
+  --border-input: #d2cfc5;
   --green-calm: #2a5c43;
   --green-hover: #214935;
 }
@@ -103,10 +104,13 @@ body {
   display: inline-block;
   padding: 13px 20px;
   border-radius: 8px;
+  border: none;
+  font-family: inherit;
   font-size: 16px;
   font-weight: 500;
   text-decoration: none;
   text-align: center;
+  cursor: pointer;
   transition: background-color 0.15s ease;
 }
 
@@ -133,7 +137,7 @@ body {
   background-color: #eceae2;
 }
 
-/* Our Cars section with a soft top line to separate sections */
+/* Our Cars section on the main home page */
 .cars {
   border-top: 1px solid var(--border-soft);
   padding: 36px 0 48px;
@@ -203,7 +207,12 @@ body {
   margin-bottom: 14px;
 }
 
-/* Quiet green text link at the bottom of each card */
+/* Remove extra bottom gap when a card has no link underneath */
+.car-specs:last-child {
+  margin-bottom: 0;
+}
+
+/* Quiet green text link */
 .car-link {
   margin-top: auto;
   font-size: 15px;
@@ -212,10 +221,117 @@ body {
   text-decoration: none;
 }
 
-/* Underline card link gently when hovered */
+/* Underline link gently when hovered */
 .car-link:hover {
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+/* Draft Your Rental Message section on branch pages */
+.draft {
+  border-top: 1px solid var(--border-soft);
+  padding: 36px 0 48px;
+}
+
+/* Section title above the message builder */
+.draft h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Soft rounded card holding the message builder controls */
+.draft-box {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-soft);
+  border-radius: 10px;
+  padding: 22px 24px;
+}
+
+/* Two-column row for pairing related fields on wider screens */
+.draft-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+/* Stack label neatly above each input control */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Clear, calm field label */
+.field label,
+.preview-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+/* Place date picker and time dropdown side by side */
+.date-time-pair {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 8px;
+}
+
+/* Clean, easy-to-tap styling for all dropdowns and date pickers */
+.field select,
+.field input[type="date"] {
+  width: 100%;
+  padding: 10px 11px;
+  border: 1px solid var(--border-input);
+  border-radius: 7px;
+  background-color: #ffffff;
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 15px;
+}
+
+/* Calm green focus outline when a visitor taps an input */
+.field select:focus,
+.field input[type="date"]:focus {
+  outline: 2px solid var(--green-calm);
+  outline-offset: 1px;
+}
+
+/* Space around the live message preview area */
+.preview-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 4px;
+  margin-bottom: 16px;
+}
+
+/* Soft warm paper box displaying the drafted WhatsApp text */
+.preview-box {
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-soft);
+  border-radius: 8px;
+  padding: 14px 16px;
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--text-main);
+  white-space: pre-wrap;
+}
+
+/* Align Copy button and helper text neatly */
+.copy-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Quiet instruction next to the Copy button */
+.copy-hint {
+  font-size: 14px;
+  color: var(--text-muted);
 }
 
 /* Good to Know / How It Works section separated by a soft top line */
@@ -224,7 +340,7 @@ body {
   padding: 36px 0 48px;
 }
 
-/* Section title matching Our Cars */
+/* Section title matching previous sections */
 .info h2 {
   font-size: 20px;
   font-weight: 600;
@@ -301,7 +417,7 @@ body {
   color: var(--text-main);
 }
 
-/* Stack cards into one column and make buttons full-width on phones */
+/* Stack grids into one column and make buttons full-width on phones */
 @media (max-width: 560px) {
   .welcome {
     padding: 36px 0 32px;
@@ -311,7 +427,12 @@ body {
     width: 100%;
   }
 
-  .car-grid {
+  .car-grid,
+  .draft-row {
     grid-template-columns: 1fr;
+  }
+
+  .draft-box {
+    padding: 18px 16px;
   }
 }
