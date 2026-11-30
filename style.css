@@ -1,4 +1,4 @@
-/* RC Rentals & Tours - Shared Stylesheet (v0.1.1) */
+/* RC Rentals & Tours - Shared Stylesheet (v0.3.0) */
 
 /* Easy-on-the-eyes color palette stored as reusable names */
 :root {
@@ -9,6 +9,11 @@
   --border-soft: #e4e2da;
   --green-calm: #2a5c43;
   --green-hover: #214935;
+}
+
+/* Smooth scrolling when jumping to #cars on the home page */
+html {
+  scroll-behavior: smooth;
 }
 
 /* Keep padding inside element widths so nothing overflows the screen */
@@ -96,6 +101,12 @@ body {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
+}
+
+/* Quiet link below branch buttons to view cars on the home page */
+.welcome .cars-jump {
+  margin-top: 18px;
+  margin-bottom: 0;
 }
 
 /* Shared button shape and tap-friendly size */
@@ -201,6 +212,11 @@ body {
   font-size: 15px;
   color: var(--text-muted);
   margin-bottom: 14px;
+}
+
+/* Remove extra bottom gap when a card has no link underneath */
+.car-specs:last-child {
+  margin-bottom: 0;
 }
 
 /* Quiet green text link at the bottom of each card */
